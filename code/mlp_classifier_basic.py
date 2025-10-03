@@ -60,5 +60,3 @@ else:
     plt.ylabel('True')
     plt.show()
     
-    
-    #Accuracy score: 50.75%
