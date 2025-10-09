@@ -15,7 +15,7 @@ traffic-sign-classification/
 │   ├── mlp_classifier_basic.py
 │   ├── mlp_classifier_epochs.py
 │   └── cnn_pytorch.py
-├── dataset/   (you need to add this manually)
+├── Traffic sign dataset/   (you need to add this manually)
 |   ├── 1 (test set)
 |   └── 2 (train test)
 ├── requirements.txt
